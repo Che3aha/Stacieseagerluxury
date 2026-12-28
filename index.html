@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action https://api.web3forms.com; script-src 'self' 'sha256-Co5Cy4zZ4FSWnBnbP5jXRpg5gIc30H9xbtFDspnIxsk=' 'sha256-wYn53S6SPmQIVBWvNRcMWc3hpv+//P70H1bAMg5dza4=' 'sha256-kbPr74LGEh6/YoaGRtgGfH8BYVlXeWX9M3W1bvI+9eM='; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com 'sha256-5ifSJAlwOIgP5axODjjq1MsyI8QBsc/NBwWZqMFB1A4='; style-src-attr 'none'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action https://api.web3forms.com; script-src 'self' 'sha256-Co5Cy4zZ4FSWnBnbP5jXRpg5gIc30H9xbtFDspnIxsk=' 'sha256-wYn53S6SPmQIVBWvNRcMWc3hpv+//P70H1bAMg5dza4=' 'sha256-6lY6XOGiDD5OqeDd84Bv4XaE5+0X32wAdkXrn6HcvU4='; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com 'sha256-5ifSJAlwOIgP5axODjjq1MsyI8QBsc/NBwWZqMFB1A4='; style-src-attr 'none'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Stacie Seager - Luxury Extensions + Signature Blonding + Color</title>
 <meta name="description" content="Stacie Seager is a Scottsdale luxury hair extensions and blonding specialist offering bespoke color, seamless extensions, and precision haircuts. Book a private consultation.">
@@ -2071,7 +2071,7 @@
   const entranceLogo = document.getElementById('entranceLogo');
   let entranceSeen = false;
   try { entranceSeen = sessionStorage.getItem('stacieEntranceSeen') === 'true'; } catch (error) {}
-  if(entranceSeen){
+  if(entranceSeen || window.location.hash === '#memberships'){
     siteEntrance.remove();
     document.body.classList.remove('entrance-active');
   } else {
@@ -2245,6 +2245,7 @@
   const membershipsModalClose = document.getElementById('membershipsModalClose');
   const membershipsOpenButtons = document.querySelectorAll('.memberships-open');
   function openMembershipsModal(){
+    if (window.location.hash !== '#memberships') history.pushState(null, '', '#memberships');
     membershipsModal.classList.add('open');
     nav.classList.remove('open');
     document.body.classList.add('modal-open');
@@ -2253,6 +2254,7 @@
     trackSiteEvent('memberships_modal_open');
   }
   function closeMembershipsModal(){
+    if (window.location.hash === '#memberships') history.replaceState(null, '', window.location.pathname + window.location.search);
     membershipsModal.classList.remove('open');
     document.body.classList.remove('modal-open');
   }
@@ -2729,6 +2731,16 @@
     openModal();
     history.replaceState({}, '', window.location.pathname);
   }
+
+  function syncMembershipLink(){
+    if (window.location.hash === '#memberships') {
+      siteEntrance.remove();
+      document.body.classList.remove('entrance-active');
+      if (!membershipsModal.classList.contains('open')) openMembershipsModal();
+    } else if (membershipsModal.classList.contains('open')) closeMembershipsModal();
+  }
+  window.addEventListener('hashchange', syncMembershipLink);
+  syncMembershipLink();
 </script>
 
 </body>
