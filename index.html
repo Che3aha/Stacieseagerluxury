@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action https://api.web3forms.com; script-src 'self' 'sha256-Co5Cy4zZ4FSWnBnbP5jXRpg5gIc30H9xbtFDspnIxsk=' 'sha256-wYn53S6SPmQIVBWvNRcMWc3hpv+//P70H1bAMg5dza4=' 'sha256-6lY6XOGiDD5OqeDd84Bv4XaE5+0X32wAdkXrn6HcvU4='; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com 'sha256-5ifSJAlwOIgP5axODjjq1MsyI8QBsc/NBwWZqMFB1A4='; style-src-attr 'none'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action https://api.web3forms.com; script-src 'self' 'sha256-Co5Cy4zZ4FSWnBnbP5jXRpg5gIc30H9xbtFDspnIxsk=' 'sha256-wYn53S6SPmQIVBWvNRcMWc3hpv+//P70H1bAMg5dza4=' 'sha256-/wr6aumJRAT0aNrzMZK1qchYHrOdQJ+Etk8jBQI23is='; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com 'sha256-jyLgYb9kq+IDGT8ZwLDFk8YmeH9RyKBm4OmCQmVZBVY='; style-src-attr 'none'; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'self' https://api.web3forms.com; frame-src 'none'; worker-src 'none'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Stacie Seager - Luxury Extensions + Signature Blonding + Color</title>
 <meta name="description" content="Stacie Seager is a Scottsdale luxury hair extensions and blonding specialist offering bespoke color, seamless extensions, and precision haircuts. Book a private consultation.">
@@ -1427,9 +1427,55 @@
     .hero-content h1{font-size:30px;}
     .hero-media{inset:0;width:100%;height:100%;min-height:0;margin:0;background-position:calc(100% + 135px) 7%;background-size:auto 125%;}
   }
+
+  #memberships{display:none;scroll-margin-top:0;}
+  #memberships:target{display:block;min-height:100vh;background:radial-gradient(ellipse at top,#21190e 0%,#060605 60%);}
+  body:has(> #memberships:target){zoom:1!important;overflow:auto!important;}
+  body:has(> #memberships:target) > :not(#memberships):not(script){display:none!important;}
+  #memberships .membership-page{max-width:1100px;margin:auto;padding:65px 28px 70px;}
+  #memberships .membership-head h3{letter-spacing:.07em;}
+  #memberships .page-nav{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1100px;margin:auto;padding:20px 28px;}
+  #memberships .page-nav img{width:210px;}
+  #memberships .page-links{display:flex;gap:20px;align-items:center;font-size:12px;letter-spacing:.12em;}
+  #memberships .page-links [aria-current]{color:var(--gold);}
+  #memberships .page-footer{text-align:center;padding:24px;color:var(--muted);font-size:12px;}
+  @media(max-width:560px){#memberships .page-nav{padding:16px;gap:10px}#memberships .page-nav img{width:140px}#memberships .page-links{gap:12px;font-size:10px}#memberships .membership-page{padding:40px 16px}#memberships .membership-head h3{font-size:36px}#memberships .membership-cta .btn{white-space:normal;}}
 </style>
 </head>
 <body class="entrance-active">
+<div id="memberships"><header><div class="page-nav"><a href="./" aria-label="Stacie Seager home"><img src="assets/stacie-seager-script-logo.webp" alt="Stacie Seager"></a><nav class="page-links"><a href="./">HOME</a><a href="#memberships" aria-current="page">MEMBERSHIPS</a></nav></div></header><main class="membership-page">    <div class="membership-head">
+      <p class="eyebrow">STACIE SEAGER</p>
+      <h3 id="membershipsTitle">ELITE HAIR MEMBERSHIPS</h3>
+      <p>Extensions, blonding, and luxury blowouts—created for clients who want consistent, beautifully maintained hair throughout the year.</p>
+    </div>
+    <div class="membership-plans">
+      <article class="membership-plan">
+        <h4>12-Month Plan</h4>
+        <ul class="membership-benefits">
+          <li><span><strong>Extension move-ups</strong><small>Full removal and reinstallation each visit</small></span><b>9</b></li>
+          <li><span><strong>Blonding services</strong></span><b>Up to 9</b></li>
+          <li><span><strong>Luxury blowouts</strong><small>One blowout per month</small></span><b>12</b></li>
+          <li><span><strong>Priority access</strong><small>Preferred access for ongoing maintenance</small></span><b>Included</b></li>
+        </ul>
+        <div class="membership-saving">Save 55%+<span>When paid in full</span></div>
+      </article>
+      <article class="membership-plan">
+        <h4>6-Month Plan</h4>
+        <ul class="membership-benefits">
+          <li><span><strong>Extension move-ups</strong><small>Full removal and reinstallation each visit</small></span><b>5</b></li>
+          <li><span><strong>Blonding services</strong></span><b>Up to 5</b></li>
+          <li><span><strong>Luxury blowouts</strong><small>One blowout per month</small></span><b>6</b></li>
+          <li><span><strong>Flexible payment</strong><small>Ask Stacie about available payment options</small></span><b>Available</b></li>
+        </ul>
+        <div class="membership-saving">Save 54%<span>With either payment option</span></div>
+      </article>
+    </div>
+    <p class="membership-note">Savings are based on booking move-ups and blonding services individually. Membership availability and final pricing are confirmed directly by Stacie.</p>
+    <div class="membership-cta">
+      <p>DM “ELITE” for pricing and membership details.</p>
+      <a class="btn btn-gold" href="https://www.instagram.com/stacieseager_/" target="_blank" rel="noopener">MESSAGE @STACIESEAGER_</a>
+    </div>
+</main><footer class="page-footer">Stacie Seager · Scottsdale, AZ</footer></div>
 <div class="site-entrance" id="siteEntrance" aria-label="Enter the Stacie Seager website">
   <button class="entrance-logo" id="entranceLogo" type="button" aria-label="Enter Stacie Seager website">
     <img src="assets/stacie-seager-metallic-emblem.webp" alt="Stacie Seager" width="1254" height="1254">
@@ -1444,7 +1490,7 @@
       <a href="#gallery">GALLERY</a>
       <a href="#about">ABOUT</a>
       <button class="products-open" type="button">PRODUCTS</button>
-      <button class="memberships-open" type="button">MEMBERSHIPS</button>
+      <a href="#memberships">MEMBERSHIPS</a>
       <button class="faq-open" type="button">FAQ</button>
     </nav>
     <div class="nav-cta">
@@ -1790,46 +1836,6 @@
   </div>
 </div>
 
-<div class="modal-overlay" id="membershipsModal" role="dialog" aria-modal="true" aria-labelledby="membershipsTitle">
-  <div class="modal-card membership-modal-card">
-    <button class="modal-close" id="membershipsModalClose" type="button" aria-label="Close memberships">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
-    </button>
-    <div class="membership-head">
-      <p class="eyebrow">STACIE SEAGER</p>
-      <h3 id="membershipsTitle">ELITE HAIR MEMBERSHIPS</h3>
-      <p>Extensions, blonding, and luxury blowouts—created for clients who want consistent, beautifully maintained hair throughout the year.</p>
-    </div>
-    <div class="membership-plans">
-      <article class="membership-plan">
-        <h4>12-Month Plan</h4>
-        <ul class="membership-benefits">
-          <li><span><strong>Extension move-ups</strong><small>Full removal and reinstallation each visit</small></span><b>9</b></li>
-          <li><span><strong>Blonding services</strong></span><b>Up to 9</b></li>
-          <li><span><strong>Luxury blowouts</strong><small>One blowout per month</small></span><b>12</b></li>
-          <li><span><strong>Priority access</strong><small>Preferred access for ongoing maintenance</small></span><b>Included</b></li>
-        </ul>
-        <div class="membership-saving">Save 55%+<span>When paid in full</span></div>
-      </article>
-      <article class="membership-plan">
-        <h4>6-Month Plan</h4>
-        <ul class="membership-benefits">
-          <li><span><strong>Extension move-ups</strong><small>Full removal and reinstallation each visit</small></span><b>5</b></li>
-          <li><span><strong>Blonding services</strong></span><b>Up to 5</b></li>
-          <li><span><strong>Luxury blowouts</strong><small>One blowout per month</small></span><b>6</b></li>
-          <li><span><strong>Flexible payment</strong><small>Ask Stacie about available payment options</small></span><b>Available</b></li>
-        </ul>
-        <div class="membership-saving">Save 54%<span>With either payment option</span></div>
-      </article>
-    </div>
-    <p class="membership-note">Savings are based on booking move-ups and blonding services individually. Membership availability and final pricing are confirmed directly by Stacie.</p>
-    <div class="membership-cta">
-      <p>DM “ELITE” for pricing and membership details.</p>
-      <a class="btn btn-gold" href="https://www.instagram.com/stacieseager_/" target="_blank" rel="noopener">MESSAGE @STACIESEAGER_</a>
-    </div>
-  </div>
-</div>
-
 <div class="order-modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle" aria-hidden="true">
   <div class="order-modal-card">
     <button class="order-modal-close" id="orderModalClose" type="button" aria-label="Close order form">×</button>
@@ -2016,7 +2022,7 @@
         <a href="#gallery">Gallery</a>
         <a href="#about">About</a>
         <button class="products-open" type="button">Products</button>
-        <button class="memberships-open" type="button">Memberships</button>
+        <a href="#memberships">Memberships</a>
         <button class="faq-open" type="button">FAQ</button>
         <button id="shareSiteButton" type="button">Share</button>
         <button id="privacyOpen" type="button">Privacy</button>
@@ -2071,7 +2077,7 @@
   const entranceLogo = document.getElementById('entranceLogo');
   let entranceSeen = false;
   try { entranceSeen = sessionStorage.getItem('stacieEntranceSeen') === 'true'; } catch (error) {}
-  if(entranceSeen || window.location.hash === '#memberships'){
+  if(entranceSeen || location.hash === '#memberships'){
     siteEntrance.remove();
     document.body.classList.remove('entrance-active');
   } else {
@@ -2240,28 +2246,6 @@
   productsModalClose.addEventListener('click', closeProductsModal);
   productsModal.addEventListener('click', (event) => { if(event.target === productsModal) closeProductsModal(); });
   document.addEventListener('keydown', (event) => { if(event.key === 'Escape' && productsModal.classList.contains('open')) closeProductsModal(); });
-
-  const membershipsModal = document.getElementById('membershipsModal');
-  const membershipsModalClose = document.getElementById('membershipsModalClose');
-  const membershipsOpenButtons = document.querySelectorAll('.memberships-open');
-  function openMembershipsModal(){
-    if (window.location.hash !== '#memberships') history.pushState(null, '', '#memberships');
-    membershipsModal.classList.add('open');
-    nav.classList.remove('open');
-    document.body.classList.add('modal-open');
-    membershipsModal.querySelector('.membership-modal-card').scrollTop = 0;
-    membershipsModalClose.focus();
-    trackSiteEvent('memberships_modal_open');
-  }
-  function closeMembershipsModal(){
-    if (window.location.hash === '#memberships') history.replaceState(null, '', window.location.pathname + window.location.search);
-    membershipsModal.classList.remove('open');
-    document.body.classList.remove('modal-open');
-  }
-  membershipsOpenButtons.forEach(button => button.addEventListener('click', openMembershipsModal));
-  membershipsModalClose.addEventListener('click', closeMembershipsModal);
-  membershipsModal.addEventListener('click', (event) => { if(event.target === membershipsModal) closeMembershipsModal(); });
-  document.addEventListener('keydown', (event) => { if(event.key === 'Escape' && membershipsModal.classList.contains('open')) closeMembershipsModal(); });
 
   const productCatalog = {
     'kerastase-elixir': {
@@ -2731,16 +2715,6 @@
     openModal();
     history.replaceState({}, '', window.location.pathname);
   }
-
-  function syncMembershipLink(){
-    if (window.location.hash === '#memberships') {
-      siteEntrance.remove();
-      document.body.classList.remove('entrance-active');
-      if (!membershipsModal.classList.contains('open')) openMembershipsModal();
-    } else if (membershipsModal.classList.contains('open')) closeMembershipsModal();
-  }
-  window.addEventListener('hashchange', syncMembershipLink);
-  syncMembershipLink();
 </script>
 
 </body>
